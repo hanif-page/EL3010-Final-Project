@@ -4,6 +4,11 @@
 
 **NIM:** 13224087
 
+![Clean Speech Signal in Frequency Domain](./docs/figures/a3_fft_spectrum.png)
+
+![White Noise Signal in Time Domain](./docs/figures/d4_time_domain_white.png)
+
+![Noisy White Noise and Filtered Comparison with Spectogram](./docs/figures/d1_compare_white.png)
 
 ## Structure
 ```
